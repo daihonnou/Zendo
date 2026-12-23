@@ -1,17 +1,25 @@
-# Zendo
+<p align="center">
+  <img src="images/header.png" alt="Zendo" width="100%">
+</p>
 
-友人と集まるボイスチャット。完全無料。
+<h1 align="center">Zendo</h1>
 
-自分のサーバーを立てて、友人を招く形です。
+---
+
+<p align="center">
+  友人と集まるボイスチャット。完全無料。自分のサーバーを立てて、友人を招く形です。
+</p>
 
 ![部屋](images/room.png)
 
 ## ダウンロード
 
-[Releases](../../releases/latest)
+|  |  |
+|---|---|
+| クライアント | Windows |
+| サーバー | 単一バイナリ |
 
-- クライアント: Windows
-- サーバー: 単一バイナリ
+[Releases からダウンロード](../../releases/latest)
 
 ## できること
 
