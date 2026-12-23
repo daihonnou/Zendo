@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/header.png" alt="Zendo" width="100%">
+  <img src="images/header-v2.png" alt="Zendo" width="100%">
 </p>
 
 <h1 align="center">Zendo</h1>
