@@ -2,6 +2,8 @@
   <img src="images/header-rikyu.png" alt="Zendo" width="100%">
 </p>
 
+<h1 align="center">Zendo</h1>
+
 <p align="center">
   検閲耐性のある非中央集権的な分散型ボイスチャットアプリ。完全無料。自分のサーバーを立てて使う形です。
 </p>
